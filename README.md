@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Soyoung Cho. I start where interpretations diverge. I structure the judgment and evidence. I build systems that support people.">
 </picture>
 
-## 해석이 갈리는 업무의 판단과 근거를 AI가 쓸 지식으로 구조화하고, 사람의 판단을 돕는 시스템으로 만듭니다.
+## 해석이 갈리는 업무의 판단과 근거를 AI가 쓸 지식으로 구조화하고,<br>사람의 판단을 돕는 시스템으로 만듭니다.
 
 I structure the judgment and evidence behind work where interpretations diverge into
 knowledge AI can use, and build systems that support human decisions.
