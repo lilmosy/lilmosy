@@ -1,20 +1,32 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Soyoung Cho. I read work where interpretations diverge. I model it as data. I build the system.">
+  <img src="assets/banner-light.svg" width="100%" alt="Soyoung Cho. I start where interpretations diverge. I structure the judgment and evidence. I build systems that support people.">
 </picture>
 
-## 해석이 갈리는 업무를 읽어, 데이터로 설계하고 시스템으로 만듭니다.
+## 해석이 갈리는 업무의 판단과 근거를 AI가 쓸 지식으로 구조화하고, 사람의 판단을 돕는 시스템으로 만듭니다.
 
-전문가의 말과 글에서 암묵지를 꺼내 AI-ready 데이터로 옮기고, 사람과 시점이 달라도
-판단을 일정한 기준으로 비교할 수 있게 합니다. 서강대학교에서 영미어문학과 경제학을
-공부하고, HAICoLab에서 학부 연구원으로 일합니다.
+I structure the judgment and evidence behind work where interpretations diverge into
+knowledge AI can use, and build systems that support human decisions.
+
+**질문.** 사람 안에 있던 판단의 기준과 근거를, 누구나 비교하고 AI도 활용할 수 있는
+지식으로 남길 수 있을까요?
+
+**방법.** 사람의 말과 기록, 규정과 사례에서 암묵지와 판단의 근거를 찾아, 출처가 연결된
+AI-ready 데이터로 옮깁니다. 사람과 시점이 달라도 판단을 일정한 기준으로 비교하고,
+해석이 갈리면 후보와 근거를 사람에게 넘기도록 설계합니다.
+
+**지금.** 서강대학교에서 영미어문학과 경제학을 공부하고, HAICoLab 학부 연구원으로 규정을
+어떤 구조로 적재하고 색인해야 AI가 근거를 잘 찾는지 연구합니다. 금융 업무의 판단과
+규정으로 넓혀 가려 합니다.
+
+`Knowledge Structuring` `Evidence Retrieval` `Decision Support`
 
 ## What I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><img src="assets/libcowork.jpg" width="100%" alt="청구기호 후보와 근거를 보여 주고 사서 확인을 요청하는 LibCowork 화면"></a>
+<a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-dark.svg"><img src="assets/card-libcowork-light.svg" width="100%" alt="같은 책에 두 서가의 점수가 0.93과 0.83으로 붙어 있어, 두 후보와 근거를 사서에게 넘긴다"></picture></a>
 
 ### LibCowork
 
@@ -30,7 +42,7 @@
 
 </td>
 <td width="50%" valign="top">
-<img src="assets/audit.jpg" width="100%" alt="과거 지급을 월별로 다시 판정해 내부감사에 넘기는 화면">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="지급 21건을 지금 아는 것, 그때 알 수 있던 것, 소명을 받은 뒤로 나눠 다시 판정한다"></picture>
 
 ### 내부감사, 과거 지급 재판정
 
@@ -40,13 +52,13 @@
 날과 회사가 알 수 있던 날을 나눠 다시 판정했습니다. 설계부터 구현까지 혼자
 했습니다.
 
-2026 AX 인재전쟁 과제 (가상 기업 데이터와 모의 회신, 화면은 제출 뒤 다시 만든 것)
+2026 AX 인재전쟁 과제 (가상 기업 데이터와 모의 회신)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval"><img src="assets/hclt.jpg" width="100%" alt="콘텐츠의 말로 찾다가 규정의 말로 질의를 바꿔 조항을 찾는 과정"></a>
+<a href="https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hclt-dark.svg"><img src="assets/card-hclt-light.svg" width="100%" alt="현장의 말로는 찾지 못한 조항을 규정의 말로 바꿔 찾는다"></picture></a>
 
 ### 방송심의 규정 검색
 
@@ -61,7 +73,7 @@ HCLT 2026 우수논문상, 제1저자
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HAICoLab/media-meta-framework-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/etri-dark.svg"><img src="assets/etri-light.svg" width="100%" alt="심의사례에 적힌 근거를 규정의 정확한 조항에 잇는 그림"></picture></a>
+<a href="https://github.com/HAICoLab/media-meta-framework-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="심의사례에 적힌 근거를 규정의 정확한 조항에 잇는다"></picture></a>
 
 ### 방송·미디어 지식자원 구조화
 
@@ -77,15 +89,6 @@ ETRI 발주, 웹 공개정보 기반 방송·미디어 콘텐츠 메타데이터
 </tr>
 </table>
 
-## How I work
-
-에이전트보다 먼저, 업무의 순서와 판단의 이유를 AI가 읽을 수 있게 남깁니다. 무엇을
-조회하고, 무엇을 근거로 판단하고, 어디서 사람에게 넘길지 정합니다.
-
-문서로 남겨도 해석은 갈립니다. 도서관에는 분류표가 있어도 같은 책의 번호가 갈렸고,
-방송에는 규정이 있어도 현장의 말로는 맞는 조항을 찾기 어려웠습니다. 그래서 어디서
-왜 갈렸는지까지 데이터로 남깁니다.
-
 ## How it started
 
 자산운용사 인턴 때 분할과 합병을 거친 회사의 재무자료를 맞췄습니다. 가장 오래
@@ -94,9 +97,5 @@ ETRI 발주, 웹 공개정보 기반 방송·미디어 콘텐츠 메타데이터
 [자료를 모으는 일을 자동화했지만](https://github.com/lilmosy/ai_consultant),
 무엇이 좋은 결과인지 정하지 않으면 많이 모아도 판단에 도움이 되기 어려웠습니다.
 그렇게 근거를 모으는 일에서 시작해, 무엇을 근거로 볼지 정하는 일로 나아갔습니다.
-
-## Now
-
-규정을 어떻게 적재하고 색인해야 AI가 근거를 잘 찾는지 비교하고 있습니다.
 
 syjunecho@gmail.com
