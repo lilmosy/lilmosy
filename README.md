@@ -36,25 +36,23 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 시스템에 옮겼습니다. 확실한 책은 답 하나로, 해석이 갈리는 책은 후보와 근거를
 붙입니다. 어느 쪽이든 번호를 확정하는 사람은 사서입니다.
 
-2026 서강대학교 생성형 AI 아이디어 공모전 우수상 (250위 팀 중 3위 · 5인 팀 · PoC 설계 및 구현 리드)
+2026 서강대학교 생성형 AI 아이디어 공모전 우수상          
+(250개 이상 팀 중 3위 · 5인 팀 · PoC 설계 및 구현 리드)
 
 [데모](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [코드](https://github.com/lilmosy/lib-cowork)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://lilmosy.github.io/internal-audit-timeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="지급 21건을 지금 아는 것, 그때 알 수 있던 것, 소명을 받은 뒤로 나눠 다시 판정한다"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="지급 21건을 지금 아는 것, 그때 알 수 있던 것, 소명을 받은 뒤로 나눠 다시 판정한다"></picture>
 
 ### 내부감사, 과거 지급 재판정
 
 지금 아는 것으로 과거를 판단해도 될까?
 
 나중에 드러난 관계를 이유로 이미 나간 지급을 모두 감사에 넘기는 대신, 관계가 생긴
-날과 회사가 알 수 있던 날을 나눠 다시 판정했습니다. 설계부터 구현까지 혼자
-했습니다.
+날과 회사가 알 수 있던 날을 나눠 다시 판정했습니다. 
 
-2026 AX 인재전쟁 과제 2916명 중 상위 10% (가상 기업 데이터와 모의 회신)
-
-[데모](https://lilmosy.github.io/internal-audit-timeline/) · [코드](https://github.com/lilmosy/internal-audit-timeline)
+2026 AX 인재전쟁 과제 2916명 중 상위 10% 
 
 </td>
 </tr>
@@ -66,10 +64,9 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 
 현장의 말과 규정의 말 사이에서 적용할 조항을 찾습니다. 실제 심의 의결을 방송 전
 제작안으로 다시 써서, 그 의결이 인용한 조항을 찾는지 봤습니다. 단일 정답 400건에서
-첫 번째 후보가 정답인 비율은 38.25%로, 비교한 네 시스템 중 가장 높았습니다. 10개
-후보 안에 든 비율은 2위와 비슷합니다(66.75%, 65.00%).
+첫 번째 후보가 정답인 비율은 38.25%로, 비교한 네 시스템 중 가장 높았습니다. 
 
-HCLT 2026 우수논문상, 제1저자
+HCLT 2026 우수논문상, 제1저자     
 ACL under process  
 
 [코드·데이터](https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval)
@@ -83,7 +80,8 @@ ACL under process
 방송·콘텐츠사가 쓸 규정과 심의사례를, 근거를 따라갈 수 있는 하나의 구조로 옮기는
 부분을 맡았습니다.
 
-ETRI 발주, CJ ENM 포함 4개 방송·콘텐츠사 활용 대상
+ETRI 협업        
+CJ ENM 포함 4개 방송·콘텐츠사 활용 대상      
 웹 공개정보 기반 방송·미디어 콘텐츠 메타데이터 구축 자동화 및 지식자원 구조화를 위한 통합 프레임워크 개발
 
 [코드](https://github.com/HAICoLab/media-meta-framework-2026) · [과제 소개](https://haicolab.sogang.ac.kr/projects.html)
