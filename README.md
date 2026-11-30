@@ -24,7 +24,7 @@
 시스템에 옮겼습니다. 확실한 책은 답 하나로, 해석이 갈리는 책은 후보와 근거를
 붙입니다. 어느 쪽이든 번호를 확정하는 사람은 사서입니다.
 
-2026 서강대 생성형 AI 아이디어 공모전 우수상 (학생 4인 팀, 설계·구현 담당)
+2026 서강대 생성형 AI 아이디어 공모전 우수상 (학생 4인 팀, PoC 리드)
 
 [데모](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [코드](https://github.com/lilmosy/lib-cowork)
 
