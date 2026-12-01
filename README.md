@@ -39,7 +39,7 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 2026 서강대학교 생성형 AI 아이디어 공모전 우수상          
 (250개 이상 팀 중 3위 · 5인 팀 · PoC 설계 및 구현 리드)
 
-[데모](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [코드](https://github.com/lilmosy/lib-cowork)
+[데모](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [코드](https://github.com/HAICoLab/sogang_renAIssance)
 
 </td>
 <td width="50%" valign="top">
