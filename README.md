@@ -43,7 +43,7 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="지급 21건을 지금 아는 것, 그때 알 수 있던 것, 소명을 받은 뒤로 나눠 다시 판정한다"></picture>
+<a href="https://github.com/lilmosy/internal-audit-timeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="지급 21건을 지금 아는 것, 그때 알 수 있던 것, 소명을 받은 뒤로 나눠 다시 판정한다"></picture></a>
 
 ### 내부감사, 과거 지급 재판정
 
@@ -53,6 +53,8 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 날과 회사가 알 수 있던 날을 나눠 다시 판정했습니다. 
 
 2026 AX 인재전쟁 과제 2916명 중 상위 10% 
+
+[데모](https://lilmosy.github.io/internal-audit-timeline/) · [코드](https://github.com/lilmosy/internal-audit-timeline)
 
 </td>
 </tr>
