@@ -54,7 +54,7 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 
 2026 AX 인재전쟁 과제 2916명 중 상위 10% 
 
-[데모](https://lilmosy.github.io/internal-audit-timeline/) · [코드](https://github.com/lilmosy/internal-audit-timeline)
+[데모 (공모전 제출본)](https://w07-rebate-controldeck-7cnp.axhub.app) · [코드](https://github.com/lilmosy/internal-audit-timeline)
 
 </td>
 </tr>
