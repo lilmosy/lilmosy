@@ -1,25 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Soyoung Cho. I start where interpretations diverge. I structure the judgment and evidence. I build systems that support people.">
+  <img src="assets/banner-light.svg" width="100%" alt="Soyoung Cho. Asking why before automating.">
 </picture>
 
-## 해석이 갈리는 업무의 판단과 근거를 AI가 쓸 지식으로 구조화하고,<br>사람의 판단을 돕는 시스템으로 만듭니다.
+## 판단의 이유부터 묻고,<br>AI에 맡길 일과 사람이 볼 일을 나눕니다.
 
-I structure the judgment and evidence behind work where interpretations diverge into
-knowledge AI can use, and build systems that support human decisions.
+자동화하기 전에, 담당자가 무엇을 보고 판단하는지부터 묻습니다. 반복 조회와 계산은
+코드에, 문서 판독은 AI에 맡기고, 판단이 갈리는 지점은 근거와 함께 사람에게 넘깁니다.
+지금은 서강대학교 HAICoLab 학부 연구원으로, 방송 규정을 AI가 근거를 찾을 수 있는
+구조로 만드는 연구를 합니다.
 
-**질문.** 사람 안에 있던 판단의 기준과 근거를, 누구나 비교하고 AI도 활용할 수 있는
-지식으로 남길 수 있을까요?
-
-**방법.** 사람의 말과 기록, 규정과 사례에서 암묵지와 판단의 근거를 찾아, 출처가 연결된
-AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단을 일정한 기준으로 비교하고,
-해석이 갈리면 후보와 근거를 사람에게 넘기도록 설계합니다.
-
-**지금.** 서강대학교에서 영미어문학과 경제학을 공부하고, HAICoLab 학부 연구원으로 규정을
-어떤 구조로 적재하고 색인해야 AI가 근거를 잘 찾는지 연구합니다. 여러 업무의 판단과
-규정으로 넓혀 가려 합니다.
-
-`Knowledge Structuring` `Evidence Retrieval` `Decision Support`
+`Human-AI Workflow` `Knowledge Structuring` `Evidence Retrieval`
 
 ## What I've built
 
@@ -66,7 +57,7 @@ AI-ready 데이터로 구조화합니다. 사람과 시점이 달라도 판단�
 
 현장의 말과 규정의 말 사이에서 적용할 조항을 찾습니다. 실제 심의 의결을 방송 전
 제작안으로 다시 써서, 그 의결이 인용한 조항을 찾는지 봤습니다. 단일 정답 400건에서
-첫 번째 후보가 정답인 비율은 38.25%로, 비교한 네 시스템 중 가장 높았습니다. 
+상위 10개 후보 안 정답률 66.75%로, 비교한 네 방식 중 가장 높았습니다. 
 
 HCLT 2026 우수논문상, 제1저자     
 ACL under review  
@@ -99,7 +90,7 @@ ETRI 발주
 걸린 건 계산이 아니라, 예전의 그 기업이 지금의 이 기업이 맞는지, 그 사업이
 이 사업이 맞는지 대조하는 일이었습니다. 처음에는
 [자료를 모으는 일을 자동화했지만](https://github.com/lilmosy/ai_consultant),
-무엇이 좋은 결과인지 정하지 않으면 많이 모아도 판단에 도움이 되기 어려웠습니다.
-그렇게 근거를 모으는 일에서 시작해, 무엇을 근거로 볼지 정하는 일로 나아갔습니다.
+누가 어떤 결정에 쓸지 정하지 않으니 아무도 쓰지 않았습니다.
+그렇게 자료를 모으는 일에서 시작해, AI와 사람의 일을 나누는 일로 나아갔습니다.
 
 syjunecho@gmail.com
