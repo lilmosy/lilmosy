@@ -75,7 +75,7 @@ ACL under process
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HAICoLab/media-meta-framework-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="심의사례에 적힌 근거를 규정의 정확한 조항에 잇는다"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="심의사례에 적힌 근거를 규정의 정확한 조항에 잇는다"></picture>
 
 ### 방송·미디어 지식자원 구조화
 
@@ -86,7 +86,7 @@ ETRI 발주
 CJ ENM 포함 4개 방송·콘텐츠사 활용 대상      
 웹 공개정보 기반 방송·미디어 콘텐츠 메타데이터 구축 자동화 및 지식자원 구조화를 위한 통합 프레임워크 개발
 
-[코드](https://github.com/HAICoLab/media-meta-framework-2026) · [과제 소개](https://haicolab.sogang.ac.kr/projects.html)
+(계약상 코드 비공개) · [과제 소개](https://haicolab.sogang.ac.kr/projects.html)
 
 </td>
 </tr>
