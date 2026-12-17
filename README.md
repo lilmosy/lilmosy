@@ -30,7 +30,7 @@ A librarian–AI workflow for assigning call numbers to new books. It gathers ca
 
 </td>
 <td width="50%" valign="top">
-<a href="https://haicolab.sogang.ac.kr/projects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="Regulations in different formats become one structure, and each review decision links to the exact article it cites"></picture></a>
+<a href="https://haicolab.sogang.ac.kr/projects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-v2-dark.svg"><img src="assets/card-etri-v2-light.svg" width="100%" alt="Regulations in different formats become one standard structure, and review decisions link back to the exact article they cite"></picture></a>
 
 ### Broadcast Regulation AI-Ready Data
 
@@ -46,7 +46,7 @@ A pipeline that turns broadcasting regulations and review decisions into data AI
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hclt-dark.svg"><img src="assets/card-hclt-light.svg" width="100%" alt="A scene described in production terms finds no rule; rewritten in regulatory terms, it finds the cited article"></picture></a>
+<a href="https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hclt-v2-dark.svg"><img src="assets/card-hclt-v2-light.svg" width="100%" alt="A person enters a pre-broadcast script; the agent rewrites it in regulatory terms, searches, and returns the articles to review"></picture></a>
 
 ### Regulatory Retrieval Agent
 
@@ -60,7 +60,7 @@ An agent that finds which regulations a pre-broadcast script should be checked a
 
 </td>
 <td width="50%" valign="top">
-<a href="https://lilmosy.github.io/internal-audit-timeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-dark.svg"><img src="assets/card-audit-light.svg" width="100%" alt="21 past payments re-judged by what the company could have known at the time: 15 go to internal audit"></picture></a>
+<a href="https://lilmosy.github.io/internal-audit-timeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audit-v2-dark.svg"><img src="assets/card-audit-v2-light.svg" width="100%" alt="Flagged payments routed by owner: 3 this month to executive approval, 15 past payments to internal audit, 6 to post-hoc approval"></picture></a>
 
 ### Rebate Payment Internal Control
 
