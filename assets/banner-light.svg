@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
 <title id="t">Soyoung Cho</title>
-<desc id="d">Asking why before automating.</desc>
+<desc id="d">모호한 판단을 기준으로 바꾸고, AI가 할 일과 사람이 할 일을 나눕니다.</desc>
 <style>
 .n{font:600 60px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-1.5px;fill:#16191d}
-.t{font:400 22px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:-.6px;fill:#5b636d}
+.t{font:500 24px -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Segoe UI',sans-serif;letter-spacing:-.4px;fill:#5b636d}
 .still{display:none}
 .p{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:320}
 .g{stroke:#c9ced4;stroke-width:1.5;animation:g 12s ease-in-out infinite}
@@ -18,7 +18,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:.28}}
 </style>
 <text class="n" x="38" y="132">Soyoung Cho</text>
-<text class="t" x="40" y="186">Asking why before automating.</text>
+<text class="t" x="40" y="186">모호한 판단을 기준으로 바꾸고,</text>
+<text class="t" x="40" y="222">AI가 할 일과 사람이 할 일을 나눕니다.</text>
 <g class="q"><circle cx="566" cy="150" r="22" fill="none" stroke="#16191d" stroke-width="3"/><text x="566" y="159" text-anchor="middle" style="font:700 26px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#16191d">?</text></g>
 <path class="p a" d="M590 150H700" stroke="#16191d"/>
 <path class="p b" d="M700 150C770 150 790 70 900 70" stroke="#c8202f"/>
