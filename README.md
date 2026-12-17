@@ -16,7 +16,7 @@ Currently an undergraduate research intern at **HAICoLab, Sogang University**, b
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-dark.svg"><img src="assets/card-libcowork-light.svg" width="100%" alt="Two shelves score 93 and 83, too close to call, so both candidates go to the librarian with evidence"></picture></a>
+<a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-libcowork-v2-dark.svg"><img src="assets/card-libcowork-v2-light.svg" width="100%" alt="A new book arrives; two shelves score 93 and 83, too close to call, so the librarian decides and the book is shelved"></picture></a>
 
 ### Library Call-Number Assignment
 
