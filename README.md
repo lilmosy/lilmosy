@@ -11,6 +11,8 @@ I turn ambiguous judgment into clear criteria. I start by asking how practitione
 
 Currently an undergraduate research intern at **HAICoLab, Sogang University**, researching how to structure regulations so that AI can retrieve the right evidence.
 
+`Knowledge Curation` `Retrieval-Augmented Generation` `Agentic Retrieval`
+
 ## What I've built
 
 <table>
@@ -28,11 +30,11 @@ Suggests call numbers with evidence. Clear cases get a single answer; close call
 
 <sub>Excellence Award, Sogang GenAI Idea Contest (3rd of 250+ teams) · PoC lead</sub>
 
-[Demo](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [Code](https://github.com/HAICoLab/sogang_renAIssance)
+[Demo](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [Repo](https://github.com/lilmosy/lib-cowork-demo)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://haicolab.sogang.ac.kr/projects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="Review decisions are linked to the exact article of the regulation they cite"></picture></a>
+<a href="https://haicolab.sogang.ac.kr/projects.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-etri-dark.svg"><img src="assets/card-etri-light.svg" width="100%" alt="Regulations in different formats become one structure, and each review decision links to the exact article it cites"></picture></a>
 
 ### Broadcast Regulation AI-Ready Data
 
@@ -62,7 +64,7 @@ Finds which regulations a pre-broadcast script should be checked against, evalua
 
 <sub>HCLT 2026 Excellent Paper Award · First author</sub>
 
-[Code & Data](https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval)
+[Repo](https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval)
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +80,7 @@ Links related dealers to catch payments over the approval limit before they go o
 
 <sub>Top 10% of 2,916, AX Hackathon · Solo project · Synthetic data</sub>
 
-[Demo](https://lilmosy.github.io/internal-audit-timeline/) · [Code](https://github.com/lilmosy/internal-audit-timeline)
+[Demo](https://lilmosy.github.io/internal-audit-timeline/) · [Repo](https://github.com/lilmosy/internal-audit-timeline)
 
 </td>
 </tr>
