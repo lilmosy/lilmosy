@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Soyoung Cho — Ambiguous judgment into clear criteria. AI handles the routine, people decide.">
 
 <p align="center">
-  <a href="mailto:syjunecho@gmail.com"><img src="assets/btn-email.svg" height="30" alt="Email"></a>&nbsp;
-  <a href="https://haicolab.sogang.ac.kr"><img src="assets/btn-haicolab.svg" height="30" alt="HAICoLab"></a>
+  <a href="mailto:syjunecho@gmail.com"><img src="assets/link-email.svg" height="30" alt="Email"></a>&nbsp;
+  <a href="https://haicolab.sogang.ac.kr"><img src="assets/link-haicolab.svg" height="30" alt="HAICoLab"></a>
 </p>
 
 ## About
