@@ -22,15 +22,13 @@ Currently an undergraduate research intern at **HAICoLab, Sogang University**, r
 
 ### Library Call-Number Assignment
 
-**~20 min → 3 min per book**
-
-Suggests call numbers with evidence. Clear cases get a single answer; close calls go to the librarian with both candidates.
+A librarian–AI workflow for assigning call numbers to new books. It gathers candidate shelves from vendor codes, union catalogs and the library's own collection, compares each with the books already there, and leaves the final call to the librarian.
 
 `Python` `SQL` `LLM`
 
-<sub>Excellence Award, Sogang GenAI Idea Contest (3rd of 250+ teams) · PoC lead</sub>
+<sub>2026.05–09 · Team of 5, PoC lead · Excellence Award, Sogang GenAI Idea Contest</sub>
 
-[Demo](https://lilmosy.github.io/lib-cowork-demo/library_system.html) · [Repo](https://github.com/lilmosy/lib-cowork-demo)
+<a href="https://lilmosy.github.io/lib-cowork-demo/library_system.html"><img src="assets/link-demo.svg" height="26" alt="Live demo"></a> <a href="https://github.com/lilmosy/lib-cowork-demo"><img src="assets/link-libcowork.svg" height="26" alt="lib-cowork-demo"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -38,15 +36,13 @@ Suggests call numbers with evidence. Clear cases get a single answer; close call
 
 ### Broadcast Regulation AI-Ready Data
 
-**98% of sampled citations auto-linked**
-
-Standardized about 700 regulation articles and linked each review decision to the exact article it cites. Delivered to the client.
+A pipeline that turns broadcasting regulations and review decisions into data AI can search. Every article gets an ID within its clause hierarchy, each decision is linked to the article it cites, and a review screen checks the output against the source.
 
 `Python` `PDF parsing` `Streamlit`
 
-<sub>Funded by ETRI · Owned the regulation data end to end</sub>
+<sub>2026.09–11 · Funded by ETRI · Owned the regulation data · Code private by contract</sub>
 
-[Project](https://haicolab.sogang.ac.kr/projects.html) · Code private (contract)
+<a href="https://haicolab.sogang.ac.kr/projects.html"><img src="assets/link-project.svg" height="26" alt="Project page"></a>
 
 </td>
 </tr>
@@ -56,15 +52,13 @@ Standardized about 700 regulation articles and linked each review decision to th
 
 ### Regulatory Retrieval Agent
 
-**66.75% top-10 hit rate · best of 4 methods**
-
-Finds which regulations a pre-broadcast script should be checked against, evaluated on 400 cases rebuilt from real review decisions.
+A benchmark and retrieval agent for pre-broadcast review. Real review decisions are rewritten as pre-broadcast scripts, and the agent has to find the regulations each script should be checked against.
 
 `Python` `LLM Agent` `RAG`
 
-<sub>HCLT 2026 Excellent Paper Award · First author</sub>
+<sub>2026.07–12 · First author · HCLT 2026 Excellent Paper Award</sub>
 
-[Repo](https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval)
+<a href="https://github.com/lilmosy/hclt2026-broadcast-regulatory-retrieval"><img src="assets/link-hclt.svg" height="26" alt="hclt2026-broadcast-regulatory-retrieval"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -72,18 +66,14 @@ Finds which regulations a pre-broadcast script should be checked against, evalua
 
 ### Rebate Payment Internal Control
 
-**100% of over-limit payments flagged**
-
-Links related dealers to catch payments over the approval limit before they go out. Code calculates, AI reads dealer replies, executives approve.
+An internal-control system for dealer rebates. It groups related dealers to check approval limits before payment, and re-judges past payments by what the company could have known at the time.
 
 `Python` `FastAPI` `Claude API`
 
-<sub>Top 10% of 2,916, AX Hackathon · Solo project · Synthetic data</sub>
+<sub>2026.11–12 · Solo project · Synthetic data · AX Hackathon, top 10%</sub>
 
-[Demo](https://lilmosy.github.io/internal-audit-timeline/) · [Repo](https://github.com/lilmosy/internal-audit-timeline)
+<a href="https://lilmosy.github.io/internal-audit-timeline/"><img src="assets/link-demo.svg" height="26" alt="Live demo"></a> <a href="https://github.com/lilmosy/internal-audit-timeline"><img src="assets/link-audit.svg" height="26" alt="internal-audit-timeline"></a>
 
 </td>
 </tr>
 </table>
-
-**Stack** · Python · SQL · SQLite · FastAPI · Streamlit · OpenAI / Claude API · RAG · Agentic Retrieval
